@@ -67,11 +67,7 @@ article.doc[data-component="home"] details > summary {
   display: none;
 }
 
-.doc > h1#page-title + aside + .sect1 > h2:first-child {
-  display: none;
-}
-
-.doc > h1#page-title + aside + #preamble + .sect1 > h2:first-child {
+.doc .sect1 > h2.duplicate-title {
   display: none;
 }
 
